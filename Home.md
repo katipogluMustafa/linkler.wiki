@@ -1,0 +1,1 @@
+Bu depoda çok farklı alanlarda yararlı bulduğum belgelerin linkleri paylaşılmaktadır
